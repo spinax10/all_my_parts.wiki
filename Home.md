@@ -1,0 +1,3 @@
+Hello!
+This is a compilation of all the different 3D models that I have worked on or created over my career. Most of the designs were made using Solidworks, and a few were made in Tinkercad whilst I was on my laptop. Several of the parts were for my robotics lab, and others are for my own personal enjoyment.
+If you need any of the parts, feel free to pull them and use as necessary, giving me credit if any parts are used. Thanks!
